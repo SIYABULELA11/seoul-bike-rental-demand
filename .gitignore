@@ -1,0 +1,29 @@
+# SAS temporary and generated files
+*.log
+*.lst
+*.rtf
+*.lck
+*.sas7bdat~
+
+# Local working material
+work/
+tmp/
+private/
+drafts/
+peer-evaluations/
+meeting-recordings/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.bak
+*.tmp
+
+# Python or notebook leftovers if later analysis is added
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
